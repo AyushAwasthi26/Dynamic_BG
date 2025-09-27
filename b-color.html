@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vagabond Color Changer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <script src="b-color.js" defer></script> 
+    <link rel="stylesheet" href="b-color.css">
+    </head>
+<body class="min-h-screen flex items-center justify-center p-4 font-poppins transition-colors duration-1000 bg-black">
+
+    <div class="bg-black/40 p-10 rounded-3xl shadow-2xl w-full max-w-md text-center backdrop-blur-lg border-4 border-amber-400/60 hover:bg-amber-100/15 transition-all hover:scale-110 duration-300">
+        
+        <div class="mb-10">
+            <h1 class="text-4xl font-serif text-amber-300 drop-shadow-lg mb-2">Background Changer</h1>
+        </div>
+
+        <div class="bg-black/55 py-6 px-4 mb-10 rounded-xl border border-amber-300/50 border-4">
+            <h2 class="text-lg font-semibold text-amber-200 mb-1">Current Hex Code:</h2>
+            <p id="display-status" class="text-4xl font-mono text-amber-100 tracking-widest transition-colors duration-300">#000000</p>
+        </div>
+        
+        <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+            
+            <button id="start" class="flex-1 bg-black/55 border-2 border-[#efba0df9] py-3 px-8 rounded-full shadow-xl hover:bg-amber-400 hover:border-amber-50 transition-colors duration-300 relative overflow-hidden group font-semibold text-[#efba0df9] hover:text-black text-lg">
+                Start
+                <span class="absolute top-0 left-[-100%] w-full h-full bg-gradient-to-r from-transparent via-white/50 to-transparent group-hover:animate-shimmer"></span>
+            </button>
+            
+            <button id="stop" class="flex-1 bg-black/55 border-2 border-[#efba0df9] py-3 px-8 rounded-full shadow-xl hover:bg-amber-400 hover:border-amber-50 transition-colors duration-300 relative overflow-hidden group font-semibold text-[#efba0df9] hover:text-black text-lg">
+                Stop
+                 <span class="absolute top-0 left-[-100%] w-full h-full bg-gradient-to-r from-transparent via-white/50 to-transparent group-hover:animate-shimmer"></span>
+            </button>
+            
+        </div>
+    </div>
+
+</body>
+</html>
